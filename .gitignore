@@ -1,0 +1,5 @@
+node_modules/
+.next/
+dev-build/
+out/
+.DS_Store
